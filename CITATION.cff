@@ -3,6 +3,7 @@ type: software
 title: "Tēzcatl Hermenéutico: Skill y metodología abierta para el trabajo intelectual dialógico y verificable con IA"
 message: "Si utilizas, adaptas o referencias esta metodología o skill, por favor cítala utilizando los siguientes metadatos."
 version: "0.1.1"
+doi: 10.5281/zenodo.25742779
 date-released: "2026-12-29"
 license: CC-BY-SA-4.0
 repository-code: "https://github.com/gmhh801/tezcatl-hermeneutico"

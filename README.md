@@ -2,6 +2,8 @@
 
 # Tēzcatl Hermenéutico
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25742779.svg)](https://doi.org/10.5281/zenodo.25742779)
+
 **Skill y metodología abierta para el trabajo intelectual dialógico, verificable y no sustitutivo con Inteligencia Artificial.**
 
 > *Tēzcatl necoc xapo* — «un espejo horadado, pulido por ambos lados».  
