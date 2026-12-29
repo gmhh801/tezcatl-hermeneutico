@@ -1,0 +1,28 @@
+# Temporales del sistema y editores
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+
+# Binarios pesados de audio/video (se versiona solo audio/CHECKSUMS.sha256)
+audio/*.m4a
+audio/*.mp3
+audio/*.wav
+audio/*.ogg
+audio/*.opus
+audio/*.aac
+audio/*.mp4
+audio/*.webm
+
+# Fotos y capturas pesadas de libros/fuentes (se conservan localmente)
+capturas-fuentes/*.jpg
+capturas-fuentes/*.jpeg
+capturas-fuentes/*.png
+capturas-fuentes/*.webp
+capturas-fuentes/*.heic
+capturas-fuentes/*.heif
+capturas-fuentes/*.pdf
+
+# Hojas de trabajo imprimibles generadas localmente
+hoja-trabajo-*.pdf

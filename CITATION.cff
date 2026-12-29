@@ -1,0 +1,34 @@
+cff-version: 1.2.0
+type: software
+title: "Tēzcatl Hermenéutico: Skill y metodología abierta para el trabajo intelectual dialógico y verificable con IA"
+message: "Si utilizas, adaptas o referencias esta metodología o skill, por favor cítala utilizando los siguientes metadatos."
+version: "0.1.0"
+date-released: "2026-12-29"
+license:
+  - CC-BY-SA-4.0
+  - MIT
+repository-code: "https://github.com/gmhh801/tezcatl-hermeneutico"
+url: "https://gmhh801.github.io/"
+abstract: >-
+  Skill compatible con agentes de IA (SKILL.md) y metodología abierta de trabajo
+  intelectual inspirada en la figura náhuatl del tlamatini (tēzcatl necoc xapo),
+  los valores de Programming Historian y el Instructivo de uso de IA del Instituto
+  Superior Pedro Francisco Bonó. Articula semilla orgánica en audio con huellas
+  SHA-256, auditoría directa de fuentes primarias, un espejo dialógico de dos caras
+  (choque crítico socrático y reconstrucción hermenéutica de meta-preguntas) y
+  trazabilidad transparente en Markdown y Git.
+authors:
+  - family-names: "Hernández"
+    given-names: "Geovani Misael"
+    orcid: "https://orcid.org/0009-0005-8161-5166"
+    affiliation: "Instituto Superior Pedro Francisco Bonó"
+keywords:
+  - agent-skills
+  - humanidades-digitales
+  - metodologia-abierta
+  - hermeneutica
+  - inteligencia-artificial
+  - filosofia-nahuatl
+  - integridad-academica
+  - markdown
+  - git

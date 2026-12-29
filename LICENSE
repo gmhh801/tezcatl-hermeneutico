@@ -1,0 +1,14 @@
+Dual License Notice — Tēzcatl Hermenéutico
+Copyright (c) 2026 Geovani Misael Hernández (ORCID: 0009-0005-8161-5166)
+
+This repository is dual-licensed by content type:
+
+1. Documentation, Methodology, Skill Instructions, and Templates
+   (SKILL.md, README.md, references/, resources/)
+   Licensed under Creative Commons Attribution-ShareAlike 4.0 International
+   (CC BY-SA 4.0). See LICENSE-DOCS or:
+   https://creativecommons.org/licenses/by-sa/4.0/
+
+2. Source Code and Helper Scripts
+   (scripts/)
+   Licensed under the MIT License (MIT). See LICENSE-CODE.
