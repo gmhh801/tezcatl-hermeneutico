@@ -1,3 +1,5 @@
+![Banner editorial de Tēzcatl Hermenéutico: un espejo circular de obsidiana negra horadado en el centro (tēzcatl necoc xapo) sobre fondo marfil tipo papel amate, atravesado por trazos geométricos a la izquierda que se transforman en líneas orgánicas de tinta negra, rojo cochinilla y dorado a la derecha, junto al título TĒZCATL HERMENÉUTICO y el subtítulo tēzcatl necoc xapo · metodología abierta.](./assets/tezcatl-hermeneutico-banner.jpg)
+
 # Tēzcatl Hermenéutico
 
 **Skill y metodología abierta para el trabajo intelectual dialógico, verificable y no sustitutivo con Inteligencia Artificial.**
@@ -91,8 +93,10 @@ python3 scripts/generar-hoja-pdf.py ruta/hoja.json ruta/salida.pdf
 
 Consulta [`CITATION.cff`](./CITATION.cff) para los metadatos de citación académica.
 
-## Licencias
+## Licencias y nota de transparencia
 
 Este proyecto adopta una **licencia dual**:
-- **Metodología, `SKILL.md`, documentación y plantillas (`references/`, `resources/`):** [Creative Commons Attribution-ShareAlike 4.0 International (`CC BY-SA 4.0`)](./LICENSE-DOCS).
+- **Metodología, `SKILL.md`, documentación y plantillas (`references/`, `resources/`, `assets/`):** [Creative Commons Attribution-ShareAlike 4.0 International (`CC BY-SA 4.0`)](./LICENSE-DOCS).
 - **Código y scripts (`scripts/`):** [Licencia MIT (`MIT`)](./LICENSE-CODE).
+
+*Nota de transparencia:* El diseño conceptual, la arquitectura del método y las decisiones editoriales fueron elaborados por el autor a partir de su práctica investigativa. En la redacción de los scripts auxiliares, la estructuración del repositorio y la generación de la ilustración de cabecera (`assets/tezcatl-hermeneutico-banner.jpg`, bajo dirección conceptual del autor) se empleó asistencia de IA (Antigravity CLI / Gemini / Nano Banana), revisada y validada manualmente.
